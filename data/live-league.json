@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-05T03:42:34.240Z",
+  "updatedAt": "2026-11-11T18:45:22.194Z",
   "schemaVersion": 1,
   "seasonStarted": true,
   "entryCount": 17,
@@ -37,7 +37,7 @@
     {
       "id": "brady-booker",
       "name": "Brady",
-      "outcome": null
+      "outcome": 8
     },
     {
       "id": "carter-krull",
@@ -346,9 +346,9 @@
         "patt-cannaday",
         "rob-antonson"
       ],
-      "currentPoints": 9,
-      "maxPossiblePoints": 59,
-      "remainingPicks": 2
+      "currentPoints": 17,
+      "maxPossiblePoints": 42,
+      "remainingPicks": 1
     },
     {
       "playerName": "Debbie Lerash",
