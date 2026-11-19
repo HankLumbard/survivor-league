@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-11T18:45:22.194Z",
+  "updatedAt": "2026-11-19T04:15:44.013Z",
   "schemaVersion": 1,
   "seasonStarted": true,
   "entryCount": 17,
@@ -52,7 +52,7 @@
     {
       "id": "danny-kilby",
       "name": "Kilby",
-      "outcome": null
+      "outcome": 10
     },
     {
       "id": "devin-way",
@@ -77,7 +77,7 @@
     {
       "id": "kristin-flickinger",
       "name": "Kristin",
-      "outcome": null
+      "outcome": 9
     },
     {
       "id": "lewis-kelly",
@@ -136,9 +136,9 @@
         "lewis-kelly",
         "sharonda-cox"
       ],
-      "currentPoints": 1,
-      "maxPossiblePoints": 101,
-      "remainingPicks": 4
+      "currentPoints": 10,
+      "maxPossiblePoints": 85,
+      "remainingPicks": 3
     },
     {
       "playerName": "Harriet Spears",
@@ -150,9 +150,9 @@
         "patt-cannaday",
         "thien-an-nguyen"
       ],
-      "currentPoints": 9,
-      "maxPossiblePoints": 84,
-      "remainingPicks": 3
+      "currentPoints": 18,
+      "maxPossiblePoints": 68,
+      "remainingPicks": 2
     },
     {
       "playerName": "Stefan Gartner",
@@ -164,9 +164,9 @@
         "lewis-kelly",
         "ori-jean-charles"
       ],
-      "currentPoints": 7,
-      "maxPossiblePoints": 107,
-      "remainingPicks": 4
+      "currentPoints": 26,
+      "maxPossiblePoints": 76,
+      "remainingPicks": 2
     },
     {
       "playerName": "Jonathan Ozer",
@@ -178,9 +178,9 @@
         "kristin-flickinger",
         "ori-jean-charles"
       ],
-      "currentPoints": 16,
-      "maxPossiblePoints": 66,
-      "remainingPicks": 2
+      "currentPoints": 35,
+      "maxPossiblePoints": 35,
+      "remainingPicks": 0
     },
     {
       "playerName": "Jordan Mattison",
@@ -192,9 +192,9 @@
         "patt-cannaday",
         "rob-antonson"
       ],
-      "currentPoints": 9,
-      "maxPossiblePoints": 59,
-      "remainingPicks": 2
+      "currentPoints": 18,
+      "maxPossiblePoints": 43,
+      "remainingPicks": 1
     },
     {
       "playerName": "Sarah Lumbard",
@@ -206,9 +206,9 @@
         "mike-pinsky",
         "sharonda-cox"
       ],
-      "currentPoints": 5,
-      "maxPossiblePoints": 105,
-      "remainingPicks": 4
+      "currentPoints": 14,
+      "maxPossiblePoints": 89,
+      "remainingPicks": 3
     },
     {
       "playerName": "Laura Rybak",
@@ -220,9 +220,9 @@
         "kristin-flickinger",
         "rob-antonson"
       ],
-      "currentPoints": 7,
-      "maxPossiblePoints": 82,
-      "remainingPicks": 3
+      "currentPoints": 16,
+      "maxPossiblePoints": 66,
+      "remainingPicks": 2
     },
     {
       "playerName": "Jena Mattison",
@@ -276,9 +276,9 @@
         "patt-cannaday",
         "sharonda-cox"
       ],
-      "currentPoints": 3,
-      "maxPossiblePoints": 103,
-      "remainingPicks": 4
+      "currentPoints": 12,
+      "maxPossiblePoints": 87,
+      "remainingPicks": 3
     },
     {
       "playerName": "Henry Lumbard",
@@ -290,9 +290,9 @@
         "mike-pinsky",
         "patt-cannaday"
       ],
-      "currentPoints": 3,
-      "maxPossiblePoints": 103,
-      "remainingPicks": 4
+      "currentPoints": 12,
+      "maxPossiblePoints": 87,
+      "remainingPicks": 3
     },
     {
       "playerName": "Nick John",
@@ -304,9 +304,9 @@
         "patt-cannaday",
         "thien-an-nguyen"
       ],
-      "currentPoints": 3,
-      "maxPossiblePoints": 103,
-      "remainingPicks": 4
+      "currentPoints": 13,
+      "maxPossiblePoints": 88,
+      "remainingPicks": 3
     },
     {
       "playerName": "Beth Valenti",
@@ -332,9 +332,9 @@
         "maggie-nestor",
         "mike-pinsky"
       ],
-      "currentPoints": 1,
-      "maxPossiblePoints": 101,
-      "remainingPicks": 4
+      "currentPoints": 10,
+      "maxPossiblePoints": 85,
+      "remainingPicks": 3
     },
     {
       "playerName": "Frank Mattison",
@@ -360,9 +360,9 @@
         "ori-jean-charles",
         "thien-an-nguyen"
       ],
-      "currentPoints": 7,
-      "maxPossiblePoints": 107,
-      "remainingPicks": 4
+      "currentPoints": 16,
+      "maxPossiblePoints": 91,
+      "remainingPicks": 3
     }
   ]
 }
