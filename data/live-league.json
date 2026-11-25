@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19T04:15:44.013Z",
+  "updatedAt": "2026-11-25T22:50:06.111Z",
   "schemaVersion": 1,
   "seasonStarted": true,
   "entryCount": 17,
@@ -82,7 +82,7 @@
     {
       "id": "lewis-kelly",
       "name": "Lewis",
-      "outcome": null
+      "outcome": 11
     },
     {
       "id": "linnea-capobianco",
@@ -136,9 +136,9 @@
         "lewis-kelly",
         "sharonda-cox"
       ],
-      "currentPoints": 10,
-      "maxPossiblePoints": 85,
-      "remainingPicks": 3
+      "currentPoints": 21,
+      "maxPossiblePoints": 71,
+      "remainingPicks": 2
     },
     {
       "playerName": "Harriet Spears",
@@ -164,9 +164,9 @@
         "lewis-kelly",
         "ori-jean-charles"
       ],
-      "currentPoints": 26,
-      "maxPossiblePoints": 76,
-      "remainingPicks": 2
+      "currentPoints": 37,
+      "maxPossiblePoints": 62,
+      "remainingPicks": 1
     },
     {
       "playerName": "Jonathan Ozer",
@@ -248,9 +248,9 @@
         "sharonda-cox",
         "thien-an-nguyen"
       ],
-      "currentPoints": 7,
-      "maxPossiblePoints": 107,
-      "remainingPicks": 4
+      "currentPoints": 18,
+      "maxPossiblePoints": 93,
+      "remainingPicks": 3
     },
     {
       "playerName": "Shaun Rybak",
