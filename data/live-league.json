@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T22:50:06.111Z",
+  "updatedAt": "2026-12-09T11:55:56.243Z",
   "schemaVersion": 1,
   "seasonStarted": true,
   "entryCount": 17,
@@ -42,12 +42,12 @@
     {
       "id": "carter-krull",
       "name": "Carter",
-      "outcome": null
+      "outcome": 13
     },
     {
       "id": "cristian-chavez",
       "name": "Christian",
-      "outcome": null
+      "outcome": 14
     },
     {
       "id": "danny-kilby",
@@ -92,7 +92,7 @@
     {
       "id": "maggie-nestor",
       "name": "Maggie",
-      "outcome": null
+      "outcome": 12
     },
     {
       "id": "mike-pinsky",
@@ -150,9 +150,9 @@
         "patt-cannaday",
         "thien-an-nguyen"
       ],
-      "currentPoints": 18,
-      "maxPossiblePoints": 68,
-      "remainingPicks": 2
+      "currentPoints": 30,
+      "maxPossiblePoints": 55,
+      "remainingPicks": 1
     },
     {
       "playerName": "Stefan Gartner",
@@ -206,9 +206,9 @@
         "mike-pinsky",
         "sharonda-cox"
       ],
-      "currentPoints": 14,
-      "maxPossiblePoints": 89,
-      "remainingPicks": 3
+      "currentPoints": 27,
+      "maxPossiblePoints": 77,
+      "remainingPicks": 2
     },
     {
       "playerName": "Laura Rybak",
@@ -220,9 +220,9 @@
         "kristin-flickinger",
         "rob-antonson"
       ],
-      "currentPoints": 16,
-      "maxPossiblePoints": 66,
-      "remainingPicks": 2
+      "currentPoints": 30,
+      "maxPossiblePoints": 55,
+      "remainingPicks": 1
     },
     {
       "playerName": "Jena Mattison",
@@ -234,9 +234,9 @@
         "mike-pinsky",
         "ori-jean-charles"
       ],
-      "currentPoints": 13,
-      "maxPossiblePoints": 88,
-      "remainingPicks": 3
+      "currentPoints": 26,
+      "maxPossiblePoints": 76,
+      "remainingPicks": 2
     },
     {
       "playerName": "Jackie Lerash",
@@ -262,9 +262,9 @@
         "ori-jean-charles",
         "patt-cannaday"
       ],
-      "currentPoints": 10,
-      "maxPossiblePoints": 85,
-      "remainingPicks": 3
+      "currentPoints": 36,
+      "maxPossiblePoints": 61,
+      "remainingPicks": 1
     },
     {
       "playerName": "Jennifer Spears Rybak",
@@ -276,9 +276,9 @@
         "patt-cannaday",
         "sharonda-cox"
       ],
-      "currentPoints": 12,
-      "maxPossiblePoints": 87,
-      "remainingPicks": 3
+      "currentPoints": 37,
+      "maxPossiblePoints": 62,
+      "remainingPicks": 1
     },
     {
       "playerName": "Henry Lumbard",
@@ -290,9 +290,9 @@
         "mike-pinsky",
         "patt-cannaday"
       ],
-      "currentPoints": 12,
-      "maxPossiblePoints": 87,
-      "remainingPicks": 3
+      "currentPoints": 37,
+      "maxPossiblePoints": 62,
+      "remainingPicks": 1
     },
     {
       "playerName": "Nick John",
@@ -304,9 +304,9 @@
         "patt-cannaday",
         "thien-an-nguyen"
       ],
-      "currentPoints": 13,
-      "maxPossiblePoints": 88,
-      "remainingPicks": 3
+      "currentPoints": 25,
+      "maxPossiblePoints": 75,
+      "remainingPicks": 2
     },
     {
       "playerName": "Beth Valenti",
@@ -318,9 +318,9 @@
         "patt-cannaday",
         "sharonda-cox"
       ],
-      "currentPoints": 10,
-      "maxPossiblePoints": 85,
-      "remainingPicks": 3
+      "currentPoints": 22,
+      "maxPossiblePoints": 72,
+      "remainingPicks": 2
     },
     {
       "playerName": "Margo Mattison",
@@ -332,9 +332,9 @@
         "maggie-nestor",
         "mike-pinsky"
       ],
-      "currentPoints": 10,
-      "maxPossiblePoints": 85,
-      "remainingPicks": 3
+      "currentPoints": 22,
+      "maxPossiblePoints": 72,
+      "remainingPicks": 2
     },
     {
       "playerName": "Frank Mattison",
@@ -360,9 +360,9 @@
         "ori-jean-charles",
         "thien-an-nguyen"
       ],
-      "currentPoints": 16,
-      "maxPossiblePoints": 91,
-      "remainingPicks": 3
+      "currentPoints": 30,
+      "maxPossiblePoints": 80,
+      "remainingPicks": 2
     }
   ]
 }
