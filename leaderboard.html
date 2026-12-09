@@ -8,8 +8,6 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.svg" type="image/svg+xml" sizes="180x180" />
 <link rel="stylesheet" href="css/style.css" />
 <style>
-  .admin-column { display: none; }
-  .admin-column.revealed { display: table-cell; }
   .admin-reveal-section { padding-top: 12px; }
   .standings-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
   .standings-header h1 { margin-bottom: 0; }
@@ -84,8 +82,6 @@
             <th>Rank</th>
             <th>Team</th>
             <th>Points</th>
-            <th class="admin-column">Max possible</th>
-            <th class="admin-column">Upside</th>
             <th>Picks</th>
           </tr>
         </thead>
@@ -203,8 +199,6 @@ async function load() {
       <td>${idx + 1}</td>
       <td><strong>${r.teamName}</strong></td>
       <td><strong>${r.current}</strong></td>
-      <td class="admin-column"><strong>${r.max}</strong></td>
-      <td class="admin-column">${r.upside > 0 ? `+${r.upside}` : "—"}</td>
       <td class="picks-cell">${picksHtml}</td>
     `;
     tbody.appendChild(tr);
@@ -277,16 +271,7 @@ function statusClass(outcome) {
 }
 
 function revealAdminColumns() {
-  const pin = window.prompt("Solve the ’90s music riddle: Blink + Snoop’s favorite time of day. Enter the sum to reveal Max Points and Upside:");
-  if (pin === "602") {
-    document.querySelectorAll(".admin-column").forEach((el) => {
-      el.classList.add("revealed");
-    });
-    document.getElementById("reveal-admin-btn").textContent = "Max Points & Upside Revealed";
-    document.getElementById("reveal-admin-btn").disabled = true;
-  } else if (pin !== null) {
-    window.alert("Incorrect PIN.");
-  }
+  window.alert("Don’t you want to be surprised?");
 }
 
 function renderCastawayCards(castawaysById) {
