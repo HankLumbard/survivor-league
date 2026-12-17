@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:55:56.243Z",
+  "updatedAt": "2026-12-17T02:38:00.419Z",
   "schemaVersion": 1,
   "seasonStarted": true,
   "entryCount": 17,
@@ -122,7 +122,7 @@
     {
       "id": "thien-an-nguyen",
       "name": "Thien An",
-      "outcome": null
+      "outcome": 15
     }
   ],
   "entries": [
@@ -150,9 +150,9 @@
         "patt-cannaday",
         "thien-an-nguyen"
       ],
-      "currentPoints": 30,
-      "maxPossiblePoints": 55,
-      "remainingPicks": 1
+      "currentPoints": 45,
+      "maxPossiblePoints": 45,
+      "remainingPicks": 0
     },
     {
       "playerName": "Stefan Gartner",
@@ -248,9 +248,9 @@
         "sharonda-cox",
         "thien-an-nguyen"
       ],
-      "currentPoints": 18,
-      "maxPossiblePoints": 93,
-      "remainingPicks": 3
+      "currentPoints": 33,
+      "maxPossiblePoints": 83,
+      "remainingPicks": 2
     },
     {
       "playerName": "Shaun Rybak",
@@ -304,9 +304,9 @@
         "patt-cannaday",
         "thien-an-nguyen"
       ],
-      "currentPoints": 25,
-      "maxPossiblePoints": 75,
-      "remainingPicks": 2
+      "currentPoints": 40,
+      "maxPossiblePoints": 65,
+      "remainingPicks": 1
     },
     {
       "playerName": "Beth Valenti",
@@ -360,9 +360,9 @@
         "ori-jean-charles",
         "thien-an-nguyen"
       ],
-      "currentPoints": 30,
-      "maxPossiblePoints": 80,
-      "remainingPicks": 2
+      "currentPoints": 45,
+      "maxPossiblePoints": 70,
+      "remainingPicks": 1
     }
   ]
 }
