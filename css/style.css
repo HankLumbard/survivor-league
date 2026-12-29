@@ -196,3 +196,15 @@ footer .container::after { content: "Season 51: Operated by Hank"; font-size: .9
     transform: none;
   }
 }
+
+/* Four persistent navigation destinations, including completed-season results. */
+.navlinks-history { flex-wrap: wrap; align-items: center; }
+.navlinks-history a { white-space: nowrap; }
+@media (max-width: 640px) {
+  .navlinks-history { gap: 8px; }
+  .navlinks-history a { font-size: clamp(1rem, 3.6vw, 1.3rem); padding-bottom: 8px; }
+}
+@media (min-width: 801px) and (max-width: 1150px) {
+  .navlinks-history { gap: 16px; justify-content: flex-end; }
+  .navlinks-history a { font-size: 1.25rem; }
+}
