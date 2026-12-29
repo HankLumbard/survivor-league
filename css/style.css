@@ -152,10 +152,9 @@ tr.rank-1 td:first-child { color:#ffe29a; font-weight:800; }
 .roster-card.fake-card .ban-bar { width:5px; }
 .roster-card.fake-card .roster-occ.fake-reason { color:#b7c1bb; font-style:italic; }
 .roster-card.fake-card.revealed .roster-occ.fake-reason { color:#ff9c63; font-style:normal; }
-.torch-band { position:relative; overflow:hidden; padding:78px 0 62px; isolation:isolate; }
-.torch-band::before { content:""; position:absolute; inset:0; background:url("../images/torchsnuff.jpg") center 38%/cover no-repeat; opacity:.42; filter:saturate(.9) contrast(1.08); z-index:-2; }
-.torch-band::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,#03141b 0%,rgba(3,20,27,.35) 50%,#03141b 100%),radial-gradient(520px 280px at 62% 50%,rgba(239,106,37,.18),transparent 60%); z-index:-1; }
-.torch-band .container { position:relative; }
+.season-header-band { position:relative; overflow:hidden; padding:78px 0 62px; isolation:isolate; }
+.season-header-band::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,#03141b 0%,rgba(3,20,27,.35) 50%,#03141b 100%),radial-gradient(520px 280px at 62% 50%,rgba(239,106,37,.18),transparent 60%); z-index:-1; }
+.season-header-band .container { position:relative; }
 .torch-sub { color:#d4dbd3; max-width:44ch; margin:0; }
 footer { border-top:1px solid var(--line); padding:30px 0; color:#aeb8b3; font-size:.9rem; background:rgba(1,9,13,.72); }
 footer .container { font-size: 0; }

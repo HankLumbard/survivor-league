@@ -3,9 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Leaderboard — Survivor 51 Fantasy League</title>
-<link rel="icon" href="images/flame.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="images/apple-touch-icon.svg" type="image/svg+xml" sizes="180x180" />
+<title>Leaderboard — Survivor 52 Fantasy League</title>
 <link rel="stylesheet" href="css/style.css" />
 <style>
   .admin-reveal-section { padding-top: 12px; }
@@ -37,8 +35,7 @@
 <nav class="topnav">
   <div class="container">
     <a class="brand" href="index.html">
-      <span class="brand-flame" aria-hidden="true">🔥</span>
-      <span class="brand-title"><span class="season-label">Survivor 51</span> Fantasy League</span>
+      <span class="brand-title"><span class="season-label">Survivor 52</span> Fantasy League</span>
     </a>
     <div class="navlinks">
       <a href="index.html">Home</a>
@@ -50,22 +47,24 @@
 
 <header class="hero">
   <div class="container">
-    <div class="eyebrow" id="week-label"><span class="season-label">SURVIVOR 51</span> · LIVE BOARD</div>
+    <div class="eyebrow" id="week-label"><span class="season-label">SURVIVOR 52</span> · LIVE BOARD</div>
+    <img id="season-leaderboard-header" class="hidden" alt="Season 52 leaderboard artwork" style="display:block;width:100%;max-height:360px;object-fit:contain;margin-bottom:20px;" />
     <div class="standings-header">
       <h1>Standings</h1>
       <a class="btn standings-payment" id="venmo-link" href="https://venmo.com/u/Henry-Lumbard-1" target="_blank" rel="noopener">Pay via Venmo</a>
     </div>
     <p class="muted" id="lead-sub">Loading&hellip;</p>
-    <p class="small muted" id="scoring-brief"><strong>Scoring:</strong> Eliminations before picks lock earn 0 points. Starting with Episode 2, eliminations earn 1 point, then increase by 1 each time, up to 17 for the last elimination before the Final 3. <strong>Final 3: 20 points. Winner: 25 points total.</strong> Scores are updated one episode behind the broadcast.</p>
+    <p class="small muted" id="scoring-brief"><strong>Proposed scoring:</strong> Eliminations before picks lock earn 0 points. Starting with Episode 2, eliminations earn 1 point, then increase by 1 each time, with the final elimination value pending cast confirmation. <strong>Final 3: 20 points. Winner: 25 points total.</strong> Scores are updated one episode behind the broadcast.</p>
   </div>
 </header>
 
 <section id="pre-season" class="hidden">
   <div class="container">
     <div class="panel center">
-      <h3>Picks are open through the premiere</h3>
-      <p class="muted"><span id="entry-count">0</span> teams have entered so far. Everyone's picks and live scoring will be posted here after the Episode 2 entry deadline on <span id="entry-deadline">September 30, 2026</span>.</p>
-      <a class="btn" href="entry.html">Draft your team</a>
+      <h3 id="pres-season-title">Registration is not open</h3>
+      <p class="muted"><span id="entry-count">0</span> teams have entered so far. Everyone's picks and live scoring will be posted here after the Episode 2 entry deadline on <span id="entry-deadline">March 3, 2027 (tentative)</span>.</p>
+      <a class="btn" href="entry.html">Registration status</a>
+      <a class="btn secondary" href="archive/season-51/">Season 51 final standings</a>
 
     </div>
   </div>
@@ -93,7 +92,7 @@
 </section>
 
 <section id="cast-pool" class="hidden tight">
-  <div class="torch-band">
+  <div class="season-header-band">
     <div class="container">
       <h2>The tribe has spoken</h2>
       <p class="torch-sub">Where every castaway stands, and what each one is worth.</p>
@@ -112,11 +111,11 @@
 
 <footer>
   <div class="container">
-    <span class="season-label">Survivor 51</span> Fantasy League &mdash; run by <span id="commissioner-name">Henry</span> &middot; entry fee <span id="footer-entry-fee">$10</span> via Venmo (<span id="footer-venmo">@Henry-Lumbard-1</span>)
+    <span class="season-label">Survivor 52</span> Fantasy League &mdash; run by <span id="commissioner-name">Henry</span> &middot; entry fee <span id="footer-entry-fee">$10</span> via Venmo (<span id="footer-venmo">@Henry-Lumbard-1</span>)
   </div>
 </footer>
 
-<script src="js/config.js"></script>
+<script src="js/config.js?v=s52-preview-1"></script>
 <script src="js/api.js"></script>
 <script src="js/castaways.js"></script>
 <script src="js/scoring.js"></script>
@@ -128,11 +127,13 @@ async function load() {
   applyLeagueSettings(loadedSettings);
   document.querySelectorAll(".season-label").forEach((el) => el.textContent = LEAGUE.seasonLabel);
   const settings = { ...loadedSettings, seasonStarted: data.seasonStarted === true };
+  if (LEAGUE.leaderboardHeaderPath) { const img = document.getElementById("season-leaderboard-header"); img.src = LEAGUE.leaderboardHeaderPath; img.onload = () => img.classList.remove("hidden"); }
   document.getElementById("footer-entry-fee").textContent = settings.entryFee;
   document.getElementById("footer-venmo").textContent = "@" + settings.venmoHandle;
   document.getElementById("commissioner-name").textContent = settings.commissionerName;
   const venmoLink = document.getElementById("venmo-link");
-  if (venmoLink) {
+  if (venmoLink && !REGISTRATION_ENABLED) venmoLink.classList.add("hidden");
+  if (venmoLink && REGISTRATION_ENABLED) {
     venmoLink.href = getVenmoEntryUrl();
     venmoLink.textContent = `Pay ${settings.entryFee} on Venmo (@${settings.venmoHandle})`;
   }
@@ -144,7 +145,8 @@ async function load() {
   document.getElementById("entry-count").textContent = entries.length;
 
   if (!settings.seasonStarted) {
-    document.getElementById("lead-sub").textContent = "Picks reveal before the Episode 2 entry deadline.";
+    document.getElementById("lead-sub").textContent = REGISTRATION_ENABLED ? "Picks reveal after the Episode 2 entry deadline." : "Season 52 preparation is underway. Registration is closed.";
+    document.getElementById("pres-season-title").textContent = REGISTRATION_ENABLED ? "Registration is open" : "Registration is not open";
     document.getElementById("pre-season").classList.remove("hidden");
     return;
   }
@@ -152,9 +154,9 @@ async function load() {
   document.getElementById("lead-sub").textContent = "The Tribe Has Spoken!";
 
   // Load castaways. The sheet is the live source for outcome/name/etc, but it
-  // has no photo column -- photos only live in the static SURVIVOR_51_CAST
+  // has no photo column -- photos only live in the static SURVIVOR_52_CAST
   // list -- so start from that list and layer the sheet's fields on top.
-  const staticById = Object.fromEntries(SURVIVOR_51_CAST.map((c) => [c.id, c]));
+  const staticById = Object.fromEntries(SURVIVOR_52_CAST.map((c) => [c.id, c]));
   const castawaysById = {};
   if (SEASON_DATA_MODE === "live" && data.castaways && data.castaways.length) {
     data.castaways.forEach((c) => {
@@ -167,7 +169,7 @@ async function load() {
       };
     });
   } else {
-    SURVIVOR_51_CAST.forEach((c) => (castawaysById[c.id] = { ...c, outcome: null }));
+    SURVIVOR_52_CAST.forEach((c) => (castawaysById[c.id] = { ...c, outcome: null }));
     (data.castaways || []).forEach((c) => {
       if (castawaysById[c.id]) castawaysById[c.id].outcome = c.outcome;
     });

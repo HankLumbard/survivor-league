@@ -27,7 +27,7 @@ function applyLeagueSettings(settings) {
 }
 
 async function loadLeagueSettings() {
-  if (SEASON_DATA_MODE === "static") {
+  if (SEASON_DATA_MODE === "static" || SEASON_DATA_MODE === "preview") {
     return applyLeagueSettings(LEAGUE);
   }
 

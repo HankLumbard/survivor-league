@@ -1,3 +1,9 @@
+# Survivor 52 development preview
+
+**Do not merge this preview until the [Season 52 release checklist](docs/SEASON-52-PREPARATION.md) is complete.** The production sheet is disconnected and registration disabled. [Season 51 final archive](archive/season-51/index.html).
+
+The following original Season 51 setup notes are retained for reference only.
+
 # Survivor 51 Fantasy League Website
 
 A small static site (home, draft entry, leaderboard) for a family/friends

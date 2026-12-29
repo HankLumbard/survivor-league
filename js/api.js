@@ -17,6 +17,8 @@
 // ------------------------------------------------------------------
 
 async function apiGet(action) {
+  if (SEASON_DATA_MODE === "preview") return { seasonStarted: false, entryCount: 0, entries: [], castaways: [], settings: { ...LEAGUE } };
+  if (!SHEET_API_URL) throw new Error("Season backend is not configured");
   const url = `${SHEET_API_URL}?action=${encodeURIComponent(action)}`;
 
   const res = await fetch(url, {
@@ -46,6 +48,7 @@ async function fetchLeagueData() {
 }
 
 async function submitEntry({ playerName, teamName, phone, picks }) {
+  if (!REGISTRATION_ENABLED || SEASON_DATA_MODE === "preview" || !SHEET_API_URL) return { error: "Registration is not open." };
   const res = await fetch(SHEET_API_URL, {
     method: "POST",
     headers: {
