@@ -1,0 +1,574 @@
+{
+  "season": 51,
+  "status": "final",
+  "sourceSnapshotUpdatedAt": "2026-12-22T01:49:58.368Z",
+  "teamCount": 17,
+  "teams": [
+    {
+      "rank": 1,
+      "team": "Jackpot",
+      "points": 75,
+      "picks": [
+        {
+          "name": "Jelly",
+          "points": 17
+        },
+        {
+          "name": "Lewis",
+          "points": 11
+        },
+        {
+          "name": "Ori",
+          "points": 7
+        },
+        {
+          "name": "Sharonda",
+          "points": 25
+        },
+        {
+          "name": "Thien An",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "team": "Flint Keepers",
+      "points": 68,
+      "picks": [
+        {
+          "name": "Alexis",
+          "points": 5
+        },
+        {
+          "name": "Carter",
+          "points": 13
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        },
+        {
+          "name": "Sharonda",
+          "points": 25
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "alfredisgonnawinsurvivorpool-fred",
+      "points": 63,
+      "picks": [
+        {
+          "name": "Ana",
+          "points": 1
+        },
+        {
+          "name": "Jelly",
+          "points": 17
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Lewis",
+          "points": 11
+        },
+        {
+          "name": "Sharonda",
+          "points": 25
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "team": "Probst Me Already",
+      "points": 63,
+      "picks": [
+        {
+          "name": "Maggie",
+          "points": 12
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        },
+        {
+          "name": "Ori",
+          "points": 7
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        },
+        {
+          "name": "Sharonda",
+          "points": 25
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "team": "Jeff’s Botox Gang",
+      "points": 62,
+      "picks": [
+        {
+          "name": "Carter",
+          "points": 13
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Maggie",
+          "points": 12
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        },
+        {
+          "name": "Sharonda",
+          "points": 25
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "team": "Wavingthru",
+      "points": 62,
+      "picks": [
+        {
+          "name": "Christian",
+          "points": 14
+        },
+        {
+          "name": "Jelly",
+          "points": 17
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Ori",
+          "points": 7
+        },
+        {
+          "name": "Thien An",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "team": "In my Radical Era",
+      "points": 59,
+      "picks": [
+        {
+          "name": "Carter",
+          "points": 13
+        },
+        {
+          "name": "Jelly",
+          "points": 17
+        },
+        {
+          "name": "Linnea",
+          "points": 6
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        },
+        {
+          "name": "Ori",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "team": "Slay queen diva clock it battie 67",
+      "points": 58,
+      "picks": [
+        {
+          "name": "Ana",
+          "points": 1
+        },
+        {
+          "name": "Devin",
+          "points": 20
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Maggie",
+          "points": 12
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "team": "Brad's pitt",
+      "points": 57,
+      "picks": [
+        {
+          "name": "Eric",
+          "points": 20
+        },
+        {
+          "name": "Kilby",
+          "points": 10
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Lewis",
+          "points": 11
+        },
+        {
+          "name": "Ori",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "team": "Patt Mike Kilby",
+      "points": 56,
+      "picks": [
+        {
+          "name": "Kilby",
+          "points": 10
+        },
+        {
+          "name": "Maggie",
+          "points": 12
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        },
+        {
+          "name": "Thien An",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "team": "Never Rizo",
+      "points": 53,
+      "picks": [
+        {
+          "name": "Carter",
+          "points": 13
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Maggie",
+          "points": 12
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "team": "Jeff Ps Plastic Surgeon",
+      "points": 52,
+      "picks": [
+        {
+          "name": "Christian",
+          "points": 14
+        },
+        {
+          "name": "Maggie",
+          "points": 12
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        },
+        {
+          "name": "Ori",
+          "points": 7
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "team": "I’m back baby!",
+      "points": 47,
+      "picks": [
+        {
+          "name": "Alexis",
+          "points": 5
+        },
+        {
+          "name": "Christian",
+          "points": 14
+        },
+        {
+          "name": "Jelly",
+          "points": 17
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Rob",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "team": "Black Widow Brigade",
+      "points": 45,
+      "picks": [
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Linnea",
+          "points": 6
+        },
+        {
+          "name": "Maggie",
+          "points": 12
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        },
+        {
+          "name": "Thien An",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "team": "Surevivor",
+      "points": 37,
+      "picks": [
+        {
+          "name": "Brady",
+          "points": 8
+        },
+        {
+          "name": "Devin",
+          "points": 20
+        },
+        {
+          "name": "Jenna",
+          "points": 4
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        },
+        {
+          "name": "Rob",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "team": "Double Chocolate Chunk",
+      "points": 35,
+      "picks": [
+        {
+          "name": "Alexis",
+          "points": 5
+        },
+        {
+          "name": "Jenna",
+          "points": 4
+        },
+        {
+          "name": "Kilby",
+          "points": 10
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Ori",
+          "points": 7
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "team": "Eating Good in the Neighborhood",
+      "points": 34,
+      "picks": [
+        {
+          "name": "Jenna",
+          "points": 4
+        },
+        {
+          "name": "Kristin",
+          "points": 9
+        },
+        {
+          "name": "Mike",
+          "points": 16
+        },
+        {
+          "name": "Patt",
+          "points": 3
+        },
+        {
+          "name": "Rob",
+          "points": 2
+        }
+      ]
+    }
+  ],
+  "castaways": [
+    {
+      "id": "aaliyah-puglia",
+      "name": "Aaliyah",
+      "outcome": 0
+    },
+    {
+      "id": "alexis-levine",
+      "name": "Alexis",
+      "outcome": 5
+    },
+    {
+      "id": "ana-sani",
+      "name": "Ana",
+      "outcome": 1
+    },
+    {
+      "id": "brady-booker",
+      "name": "Brady",
+      "outcome": 8
+    },
+    {
+      "id": "carter-krull",
+      "name": "Carter",
+      "outcome": 13
+    },
+    {
+      "id": "cristian-chavez",
+      "name": "Christian",
+      "outcome": 14
+    },
+    {
+      "id": "danny-kilby",
+      "name": "Kilby",
+      "outcome": 10
+    },
+    {
+      "id": "devin-way",
+      "name": "Devin",
+      "outcome": 20
+    },
+    {
+      "id": "eric-macksoud",
+      "name": "Eric",
+      "outcome": 20
+    },
+    {
+      "id": "jelly-loblack",
+      "name": "Jelly",
+      "outcome": 17
+    },
+    {
+      "id": "jenna-doore",
+      "name": "Jenna",
+      "outcome": 4
+    },
+    {
+      "id": "kristin-flickinger",
+      "name": "Kristin",
+      "outcome": 9
+    },
+    {
+      "id": "lewis-kelly",
+      "name": "Lewis",
+      "outcome": 11
+    },
+    {
+      "id": "linnea-capobianco",
+      "name": "Linnea",
+      "outcome": 6
+    },
+    {
+      "id": "maggie-nestor",
+      "name": "Maggie",
+      "outcome": 12
+    },
+    {
+      "id": "mike-pinsky",
+      "name": "Mike",
+      "outcome": 16
+    },
+    {
+      "id": "ori-jean-charles",
+      "name": "Ori",
+      "outcome": 7
+    },
+    {
+      "id": "patt-cannaday",
+      "name": "Patt",
+      "outcome": 3
+    },
+    {
+      "id": "rob-antonson",
+      "name": "Rob",
+      "outcome": 2
+    },
+    {
+      "id": "sharonda-cox",
+      "name": "Sharonda",
+      "outcome": 25
+    },
+    {
+      "id": "thien-an-nguyen",
+      "name": "Thien An",
+      "outcome": 15
+    }
+  ]
+}
