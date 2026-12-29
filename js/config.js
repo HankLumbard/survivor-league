@@ -6,6 +6,9 @@ const SHEET_API_URL = "https://script.google.com/macros/s/AKfycby_XdTGvYffj4tv4n
 
 const SEASON_DATA_MODE = "static";
 
+// Keep navigation available after picks lock; set true to restore automatic redirects.
+const AUTO_REDIRECT_TO_LEADERBOARD = false;
+
 const LEAGUE = {
   leagueName: "Survivor 51 Fantasy League",
   seasonLabel: "Survivor 51",
