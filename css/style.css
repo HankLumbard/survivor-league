@@ -197,14 +197,36 @@ footer .container::after { content: "Season 51: Operated by Hank"; font-size: .9
   }
 }
 
-/* Four persistent navigation destinations, including completed-season results. */
-.navlinks-history { flex-wrap: wrap; align-items: center; }
-.navlinks-history a { white-space: nowrap; }
-@media (max-width: 640px) {
-  .navlinks-history { gap: 8px; }
-  .navlinks-history a { font-size: clamp(1rem, 3.6vw, 1.3rem); padding-bottom: 8px; }
+/* Keep all four destinations together in a roomier header, without widening page content. */
+.topnav .container { max-width: 1520px; }
+.navlinks-history { flex-wrap: nowrap; align-items: center; }
+.navlinks-history a { white-space: nowrap; flex: 0 0 auto; }
+@media (max-width: 1119px) {
+  .topnav .container { flex-direction: column; align-items: flex-start; padding-top: 12px; padding-bottom: 10px; gap: 10px; }
+  .navlinks-history { width: 100%; justify-content: space-between; gap: 12px; }
+  .navlinks-history a { padding: 0 0 8px; font-size: 1.3rem; }
 }
-@media (min-width: 801px) and (max-width: 1150px) {
+@media (max-width: 640px) {
+  .topnav .brand { white-space: normal; font-size: clamp(1.1rem, 4.1vw, 1.55rem); }
+  .navlinks-history { gap: 6px; }
+  .navlinks-history a { font-size: clamp(.75rem, 3.1vw, 1.15rem); }
+}
+@media (max-width: 360px) {
+  .navlinks-history { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 12px; }
+  .navlinks-history a { text-align: center; font-size: .95rem; }
+}
+@media (min-width: 1120px) {
+  .topnav .brand { font-size: 1.5rem; }
   .navlinks-history { gap: 16px; justify-content: flex-end; }
-  .navlinks-history a { font-size: 1.25rem; }
+  .navlinks-history a { font-size: 1.2rem; }
+}
+@media (min-width: 1280px) {
+  .topnav .brand { font-size: 1.75rem; }
+  .navlinks-history { gap: 22px; }
+  .navlinks-history a { font-size: 1.375rem; }
+}
+@media (min-width: 1480px) {
+  .topnav .brand { font-size: 2rem; }
+  .navlinks-history { gap: 26px; }
+  .navlinks-history a { font-size: 1.625rem; }
 }
