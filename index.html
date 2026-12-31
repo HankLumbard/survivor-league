@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Survivor 52 Fantasy League</title>
 <meta property="og:title" content="Survivor 52 Fantasy League" />
-<meta property="og:description" content="Pick 5 castaways, lock in your team, and compete for bragging rights. Entry: $10" />
+<meta property="og:description" content="Survivor 52 premieres February 24, 2027. Get ready for the next fantasy league season." />
+<meta property="og:image" content="https://outwitoutplayoutpick.com/images/season-52/home-preview.webp" />
 <meta property="og:url" content="https://outwitoutplayoutpick.com" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -24,7 +25,7 @@
   }
   .simple-home-logo {
     display: block;
-    width: min(680px, 88vw);
+    width: min(720px, 88vw);
     height: auto;
     margin: 0 auto 22px;
   }
@@ -32,6 +33,7 @@
     width: min(760px, 94vw);
     margin-top: 4px;
   }
+  footer .container::after { content: "Season 52: Operated by Hank"; }
   .home-entry-section {
     padding-top: 28px;
   }
@@ -62,10 +64,11 @@
 <main>
   <section class="simple-home-hero" aria-label="Survivor 52 Fantasy League">
     <div class="container">
-      <div class="simple-home-logo" id="logo-placeholder"><h1>Survivor 52</h1><p class="muted">Original season artwork coming soon</p></div><img class="simple-home-logo hidden" id="season-logo" alt="Survivor 52 league artwork" />
-      <div class="poster-caption premiere-countdown" aria-live="polite">
-        <div class="countdown-time" id="premiere-countdown">Loading countdown…</div>
-        <div class="countdown-date"><span id="premiere-display">Wednesday, February 24 · 8:00 PM ET</span></div>
+      <img class="simple-home-logo" id="season-logo" src="images/season-52/home-preview.webp" width="2048" height="1423" alt="Survivor 51 transforming into Survivor 52 — Outwit, Outplay, Outpick" />
+      <div class="poster-caption premiere-countdown">
+        <div class="countdown-kicker">SURVIVOR 52 PREMIERES IN</div>
+        <div class="countdown-time" id="premiere-countdown" data-premiere-at="2027-02-24T20:00:00-05:00" data-complete-text="SURVIVOR 52 PREMIERE DAY IS HERE">Loading countdown…</div>
+        <div class="countdown-date"><span id="premiere-display">Wednesday, February 24, 2027 · 8:00 PM ET</span></div>
       </div>
     </div>
   </section>
@@ -123,10 +126,10 @@
 </main>
 
 <footer><div class="container"><span class="season-label">Survivor 52</span> Fantasy League</div></footer>
-<script src="js/config.js?v=s52-preview-1"></script>
+<script src="js/config.js?v=s52-art-1"></script>
 <script src="js/api.js"></script>
 <script src="js/season.js"></script>
-<script src="js/countdown.js"></script>
+<script src="js/countdown.js?v=s52-art-1"></script>
 <script>
 (async function initHome() {
   const data = await fetchSeasonStatus().catch(() => null);
@@ -137,8 +140,7 @@
   const settings = await loadLeagueSettings();
   if (settings.logoPath) {
     const logo = document.getElementById("season-logo");
-    logo.src = settings.logoPath;
-    logo.onload = () => { logo.classList.remove("hidden"); document.getElementById("logo-placeholder").classList.add("hidden"); };
+    if (logo.getAttribute("src") !== settings.logoPath) logo.src = settings.logoPath;
   }
   document.querySelectorAll(".season-label").forEach((el) => el.textContent = settings.seasonLabel);
   document.querySelectorAll(".entry-fee").forEach((el) => el.textContent = settings.entryFee);
