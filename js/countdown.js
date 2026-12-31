@@ -1,9 +1,10 @@
 (() => {
   function startCountdown() {
-    const target = new Date(
-      (window.LEAGUE_RUNTIME || window.LEAGUE || {}).premiereDateTime || ""
-    ).getTime();
     const el = document.getElementById("premiere-countdown");
+    if (!el) return;
+    const target = new Date(
+      (window.LEAGUE_RUNTIME || window.LEAGUE || {}).premiereDateTime || el.dataset.premiereAt || ""
+    ).getTime();
     if (!el || !Number.isFinite(target)) return;
 
     clearInterval(window.__premiereCountdownTimer);
@@ -14,7 +15,7 @@
       const remaining = target - Date.now();
 
       if (remaining <= 0) {
-        el.textContent = "PREMIERE COMPLETE · LOCK IN BEFORE EPISODE 2";
+        el.textContent = el.dataset.completeText || "PREMIERE COMPLETE · LOCK IN BEFORE EPISODE 2";
         el.style.whiteSpace = "normal";
         return;
       }
@@ -33,5 +34,5 @@
   }
 
   window.addEventListener("leagueSettingsReady", startCountdown);
-  if (window.LEAGUE_RUNTIME) startCountdown();
+  if (window.LEAGUE_RUNTIME || document.getElementById("premiere-countdown")?.dataset.premiereAt) startCountdown();
 })();
